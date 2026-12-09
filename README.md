@@ -1,0 +1,1 @@
+# firebase-sdk-configuration.zip
